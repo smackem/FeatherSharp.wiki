@@ -19,9 +19,11 @@ Instead of bloating code with full property definitions like this...
 ...Feather# allows you to achieve the same by writing the following:
 
     [Feather(FeatherAction.NotifyPropertyChanged)]
-    class ViewModel
+    class ViewModel : INotifyPropertyChanged
     {
         public string Label { get; set }
+
+        // ... INotifyPropertyChanged Members
     }
 
 To inject the necessary byte code, add this post-build event:
